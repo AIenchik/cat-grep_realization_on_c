@@ -1,0 +1,4 @@
+	indented line
+col1	col2	col3
+a			b
+no trailing newline after this	tab

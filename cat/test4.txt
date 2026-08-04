@@ -1,0 +1,5 @@
+windows style line one
+windows style line two
+lone CR not before LF: ab
+
+last unix-style line

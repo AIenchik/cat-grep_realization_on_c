@@ -1,0 +1,9 @@
+Hello my name is test1.txt.
+How are u? 
+Whar is your name?
+cat
+i'm cat
+dog
+megacat
+Cat
+cAt
