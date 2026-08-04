@@ -49,7 +49,6 @@ The implementation uses the POSIX `regex.h` library for regular expression match
 ```text
 .
 ├── cat
-│   ├── .clang-format
 │   ├── Makefile
 │   ├── s21_cat.c
 │   ├── s21_cat.h
@@ -57,7 +56,6 @@ The implementation uses the POSIX `regex.h` library for regular expression match
 │   └── test*.txt
 │
 ├── grep
-│   ├── .clang-format
 │   ├── Makefile
 │   ├── s21_grep.c
 │   ├── s21_grep.h
